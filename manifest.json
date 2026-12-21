@@ -1,8 +1,8 @@
 {
   "version": "1.0.0",
-  "commit": "30190e8191f9cbbace7240133031ce0089ef4d57",
-  "updatedAt": "2026-12-21T22:32:41.586Z",
+  "commit": "0922099e45b47997ce446b724bc968bc2c76f6d9",
+  "updatedAt": "2026-12-21T22:53:21.218Z",
   "encrypted": true,
-  "sha256": "63f1fd0f296d3b4ce39322e441843b2ab36b11e098e9300fcedfae5c91890e6d",
+  "sha256": "2b6d5ac760c04c1f95192a7d0ce4acfe5e552c1a328d1b72fc440435ac34cd9b",
   "bundleUrl": "https://raw.githubusercontent.com/zorafaizz/zora-update-bundle/main/bundle.enc"
 }
